@@ -7,7 +7,7 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/ai-economy-infra'
+  npx: '@meok-labs/ai-economy-infra'
 categories:
   - Infrastructure
   - AI Governance

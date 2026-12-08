@@ -7,6 +7,6 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/supply-chain-ai'
+  npx: '@meok-labs/supply-chain-ai'
 categories:
   - Supply Chain & Logistics

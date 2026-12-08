@@ -17,7 +17,7 @@
   },
   "packages": [
     {
-      "package": "@csgaglobal/agriculture-ai",
+      "package": "@meok-labs/agriculture-ai",
       "results": [
         {
           "registry": "smithery",
@@ -35,7 +35,7 @@
       "timestamp": "2026-02-28T11:28:01.579Z"
     },
     {
-      "package": "@csgaglobal/ai-economy-infra",
+      "package": "@meok-labs/ai-economy-infra",
       "results": [
         {
           "registry": "smithery",
@@ -53,7 +53,7 @@
       "timestamp": "2026-02-28T11:28:01.581Z"
     },
     {
-      "package": "@csgaglobal/ai-governance",
+      "package": "@meok-labs/ai-governance",
       "results": [
         {
           "registry": "smithery",
@@ -71,7 +71,7 @@
       "timestamp": "2026-02-28T11:28:01.583Z"
     },
     {
-      "package": "@csgaglobal/autonomous-vehicles",
+      "package": "@meok-labs/autonomous-vehicles",
       "results": [
         {
           "registry": "smithery",
@@ -89,7 +89,7 @@
       "timestamp": "2026-02-28T11:28:01.584Z"
     },
     {
-      "package": "@csgaglobal/aws-cloud",
+      "package": "@meok-labs/aws-cloud",
       "results": [
         {
           "registry": "smithery",
@@ -107,7 +107,7 @@
       "timestamp": "2026-02-28T11:28:01.586Z"
     },
     {
-      "package": "@csgaglobal/biometrics-ai",
+      "package": "@meok-labs/biometrics-ai",
       "results": [
         {
           "registry": "smithery",
@@ -125,7 +125,7 @@
       "timestamp": "2026-02-28T11:28:01.587Z"
     },
     {
-      "package": "@csgaglobal/brave-search",
+      "package": "@meok-labs/brave-search",
       "results": [
         {
           "registry": "smithery",
@@ -143,7 +143,7 @@
       "timestamp": "2026-02-28T11:28:01.589Z"
     },
     {
-      "package": "@csgaglobal/cloud-security",
+      "package": "@meok-labs/cloud-security",
       "results": [
         {
           "registry": "smithery",
@@ -161,7 +161,7 @@
       "timestamp": "2026-02-28T11:28:01.590Z"
     },
     {
-      "package": "@csgaglobal/cobol-bridge",
+      "package": "@meok-labs/cobol-bridge",
       "results": [
         {
           "registry": "smithery",
@@ -179,7 +179,7 @@
       "timestamp": "2026-02-28T11:28:01.592Z"
     },
     {
-      "package": "@csgaglobal/compliance-audit",
+      "package": "@meok-labs/compliance-audit",
       "results": [
         {
           "registry": "smithery",
@@ -197,7 +197,7 @@
       "timestamp": "2026-02-28T11:28:01.593Z"
     },
     {
-      "package": "@csgaglobal/construction-ai",
+      "package": "@meok-labs/construction-ai",
       "results": [
         {
           "registry": "smithery",
@@ -215,7 +215,7 @@
       "timestamp": "2026-02-28T11:28:01.595Z"
     },
     {
-      "package": "@csgaglobal/context7-docs",
+      "package": "@meok-labs/context7-docs",
       "results": [
         {
           "registry": "smithery",
@@ -233,7 +233,7 @@
       "timestamp": "2026-02-28T11:28:01.596Z"
     },
     {
-      "package": "@csgaglobal/csv-analytics",
+      "package": "@meok-labs/csv-analytics",
       "results": [
         {
           "registry": "smithery",
@@ -251,7 +251,7 @@
       "timestamp": "2026-02-28T11:28:01.597Z"
     },
     {
-      "package": "@csgaglobal/data-classification",
+      "package": "@meok-labs/data-classification",
       "results": [
         {
           "registry": "smithery",
@@ -269,7 +269,7 @@
       "timestamp": "2026-02-28T11:28:01.598Z"
     },
     {
-      "package": "@csgaglobal/digital-human-library",
+      "package": "@meok-labs/digital-human-library",
       "results": [
         {
           "registry": "smithery",
@@ -287,7 +287,7 @@
       "timestamp": "2026-02-28T11:28:01.600Z"
     },
     {
-      "package": "@csgaglobal/docker-compose",
+      "package": "@meok-labs/docker-compose",
       "results": [
         {
           "registry": "smithery",
@@ -305,7 +305,7 @@
       "timestamp": "2026-02-28T11:28:01.601Z"
     },
     {
-      "package": "@csgaglobal/dsrb-defence",
+      "package": "@meok-labs/dsrb-defence",
       "results": [
         {
           "registry": "smithery",
@@ -323,7 +323,7 @@
       "timestamp": "2026-02-28T11:28:01.602Z"
     },
     {
-      "package": "@csgaglobal/employment-ai",
+      "package": "@meok-labs/employment-ai",
       "results": [
         {
           "registry": "smithery",
@@ -341,7 +341,7 @@
       "timestamp": "2026-02-28T11:28:01.604Z"
     },
     {
-      "package": "@csgaglobal/energy-ai",
+      "package": "@meok-labs/energy-ai",
       "results": [
         {
           "registry": "smithery",
@@ -359,7 +359,7 @@
       "timestamp": "2026-02-28T11:28:01.605Z"
     },
     {
-      "package": "@csgaglobal/fetch-http",
+      "package": "@meok-labs/fetch-http",
       "results": [
         {
           "registry": "smithery",
@@ -377,7 +377,7 @@
       "timestamp": "2026-02-28T11:28:01.606Z"
     },
     {
-      "package": "@csgaglobal/filesystem-ops",
+      "package": "@meok-labs/filesystem-ops",
       "results": [
         {
           "registry": "smithery",
@@ -395,7 +395,7 @@
       "timestamp": "2026-02-28T11:28:01.607Z"
     },
     {
-      "package": "@csgaglobal/financial-ai",
+      "package": "@meok-labs/financial-ai",
       "results": [
         {
           "registry": "smithery",
@@ -413,7 +413,7 @@
       "timestamp": "2026-02-28T11:28:01.609Z"
     },
     {
-      "package": "@csgaglobal/gaming-ai",
+      "package": "@meok-labs/gaming-ai",
       "results": [
         {
           "registry": "smithery",
@@ -431,7 +431,7 @@
       "timestamp": "2026-02-28T11:28:01.610Z"
     },
     {
-      "package": "@csgaglobal/git-operations",
+      "package": "@meok-labs/git-operations",
       "results": [
         {
           "registry": "smithery",
@@ -449,7 +449,7 @@
       "timestamp": "2026-02-28T11:28:01.611Z"
     },
     {
-      "package": "@csgaglobal/github-api",
+      "package": "@meok-labs/github-api",
       "results": [
         {
           "registry": "smithery",
@@ -467,7 +467,7 @@
       "timestamp": "2026-02-28T11:28:01.612Z"
     },
     {
-      "package": "@csgaglobal/gitlab-api",
+      "package": "@meok-labs/gitlab-api",
       "results": [
         {
           "registry": "smithery",
@@ -485,7 +485,7 @@
       "timestamp": "2026-02-28T11:28:01.612Z"
     },
     {
-      "package": "@csgaglobal/google-drive",
+      "package": "@meok-labs/google-drive",
       "results": [
         {
           "registry": "smithery",
@@ -503,7 +503,7 @@
       "timestamp": "2026-02-28T11:28:01.613Z"
     },
     {
-      "package": "@csgaglobal/healthcare-ai",
+      "package": "@meok-labs/healthcare-ai",
       "results": [
         {
           "registry": "smithery",
@@ -521,7 +521,7 @@
       "timestamp": "2026-02-28T11:28:01.615Z"
     },
     {
-      "package": "@csgaglobal/incident-response",
+      "package": "@meok-labs/incident-response",
       "results": [
         {
           "registry": "smithery",
@@ -539,7 +539,7 @@
       "timestamp": "2026-02-28T11:28:01.616Z"
     },
     {
-      "package": "@csgaglobal/insurance-ai",
+      "package": "@meok-labs/insurance-ai",
       "results": [
         {
           "registry": "smithery",
@@ -557,7 +557,7 @@
       "timestamp": "2026-02-28T11:28:01.617Z"
     },
     {
-      "package": "@csgaglobal/json-transformer",
+      "package": "@meok-labs/json-transformer",
       "results": [
         {
           "registry": "smithery",
@@ -575,7 +575,7 @@
       "timestamp": "2026-02-28T11:28:01.618Z"
     },
     {
-      "package": "@csgaglobal/law-enforcement-ai",
+      "package": "@meok-labs/law-enforcement-ai",
       "results": [
         {
           "registry": "smithery",
@@ -593,7 +593,7 @@
       "timestamp": "2026-02-28T11:28:01.620Z"
     },
     {
-      "package": "@csgaglobal/legal-tech-ai",
+      "package": "@meok-labs/legal-tech-ai",
       "results": [
         {
           "registry": "smithery",
@@ -611,7 +611,7 @@
       "timestamp": "2026-02-28T11:28:01.621Z"
     },
     {
-      "package": "@csgaglobal/linear-issues",
+      "package": "@meok-labs/linear-issues",
       "results": [
         {
           "registry": "smithery",
@@ -629,7 +629,7 @@
       "timestamp": "2026-02-28T11:28:01.622Z"
     },
     {
-      "package": "@csgaglobal/maritime-ai",
+      "package": "@meok-labs/maritime-ai",
       "results": [
         {
           "registry": "smithery",
@@ -647,7 +647,7 @@
       "timestamp": "2026-02-28T11:28:01.623Z"
     },
     {
-      "package": "@csgaglobal/mcp-distributor",
+      "package": "@meok-labs/mcp-distributor",
       "results": [
         {
           "registry": "smithery",
@@ -665,7 +665,7 @@
       "timestamp": "2026-02-28T11:28:01.624Z"
     },
     {
-      "package": "@csgaglobal/media-ads-ai",
+      "package": "@meok-labs/media-ads-ai",
       "results": [
         {
           "registry": "smithery",
@@ -683,7 +683,7 @@
       "timestamp": "2026-02-28T11:28:01.625Z"
     },
     {
-      "package": "@csgaglobal/memory-graph",
+      "package": "@meok-labs/memory-graph",
       "results": [
         {
           "registry": "smithery",
@@ -701,7 +701,7 @@
       "timestamp": "2026-02-28T11:28:01.626Z"
     },
     {
-      "package": "@csgaglobal/mining-ai",
+      "package": "@meok-labs/mining-ai",
       "results": [
         {
           "registry": "smithery",
@@ -719,7 +719,7 @@
       "timestamp": "2026-02-28T11:28:01.627Z"
     },
     {
-      "package": "@csgaglobal/notion-workspace",
+      "package": "@meok-labs/notion-workspace",
       "results": [
         {
           "registry": "smithery",
@@ -737,7 +737,7 @@
       "timestamp": "2026-02-28T11:28:01.628Z"
     },
     {
-      "package": "@csgaglobal/oneos-education",
+      "package": "@meok-labs/oneos-education",
       "results": [
         {
           "registry": "smithery",
@@ -755,7 +755,7 @@
       "timestamp": "2026-02-28T11:28:01.636Z"
     },
     {
-      "package": "@csgaglobal/playwright-browser",
+      "package": "@meok-labs/playwright-browser",
       "results": [
         {
           "registry": "smithery",
@@ -773,7 +773,7 @@
       "timestamp": "2026-02-28T11:28:01.637Z"
     },
     {
-      "package": "@csgaglobal/pmcp-gateway",
+      "package": "@meok-labs/pmcp-gateway",
       "results": [
         {
           "registry": "smithery",
@@ -791,7 +791,7 @@
       "timestamp": "2026-02-28T11:28:01.638Z"
     },
     {
-      "package": "@csgaglobal/policy-engine",
+      "package": "@meok-labs/policy-engine",
       "results": [
         {
           "registry": "smithery",
@@ -809,7 +809,7 @@
       "timestamp": "2026-02-28T11:28:01.639Z"
     },
     {
-      "package": "@csgaglobal/postgres-db",
+      "package": "@meok-labs/postgres-db",
       "results": [
         {
           "registry": "smithery",
@@ -827,7 +827,7 @@
       "timestamp": "2026-02-28T11:28:01.640Z"
     },
     {
-      "package": "@csgaglobal/proofof-ai",
+      "package": "@meok-labs/proofof-ai",
       "results": [
         {
           "registry": "smithery",
@@ -845,7 +845,7 @@
       "timestamp": "2026-02-28T11:28:01.641Z"
     },
     {
-      "package": "@csgaglobal/puppeteer-headless",
+      "package": "@meok-labs/puppeteer-headless",
       "results": [
         {
           "registry": "smithery",
@@ -863,7 +863,7 @@
       "timestamp": "2026-02-28T11:28:01.642Z"
     },
     {
-      "package": "@csgaglobal/quantranet-pqc",
+      "package": "@meok-labs/quantranet-pqc",
       "results": [
         {
           "registry": "smithery",
@@ -881,7 +881,7 @@
       "timestamp": "2026-02-28T11:28:01.643Z"
     },
     {
-      "package": "@csgaglobal/real-estate-ai",
+      "package": "@meok-labs/real-estate-ai",
       "results": [
         {
           "registry": "smithery",
@@ -899,7 +899,7 @@
       "timestamp": "2026-02-28T11:28:01.644Z"
     },
     {
-      "package": "@csgaglobal/red-team-ops",
+      "package": "@meok-labs/red-team-ops",
       "results": [
         {
           "registry": "smithery",
@@ -917,7 +917,7 @@
       "timestamp": "2026-02-28T11:28:01.645Z"
     },
     {
-      "package": "@csgaglobal/retail-ai",
+      "package": "@meok-labs/retail-ai",
       "results": [
         {
           "registry": "smithery",
@@ -935,7 +935,7 @@
       "timestamp": "2026-02-28T11:28:01.646Z"
     },
     {
-      "package": "@csgaglobal/secure-comms",
+      "package": "@meok-labs/secure-comms",
       "results": [
         {
           "registry": "smithery",
@@ -953,7 +953,7 @@
       "timestamp": "2026-02-28T11:28:01.646Z"
     },
     {
-      "package": "@csgaglobal/sentry-monitoring",
+      "package": "@meok-labs/sentry-monitoring",
       "results": [
         {
           "registry": "smithery",
@@ -971,7 +971,7 @@
       "timestamp": "2026-02-28T11:28:01.647Z"
     },
     {
-      "package": "@csgaglobal/sequential-thinking",
+      "package": "@meok-labs/sequential-thinking",
       "results": [
         {
           "registry": "smithery",
@@ -989,7 +989,7 @@
       "timestamp": "2026-02-28T11:28:01.648Z"
     },
     {
-      "package": "@csgaglobal/slack-messaging",
+      "package": "@meok-labs/slack-messaging",
       "results": [
         {
           "registry": "smithery",
@@ -1007,7 +1007,7 @@
       "timestamp": "2026-02-28T11:28:01.649Z"
     },
     {
-      "package": "@csgaglobal/smart-cities-ai",
+      "package": "@meok-labs/smart-cities-ai",
       "results": [
         {
           "registry": "smithery",
@@ -1025,7 +1025,7 @@
       "timestamp": "2026-02-28T11:28:01.663Z"
     },
     {
-      "package": "@csgaglobal/space-ai",
+      "package": "@meok-labs/space-ai",
       "results": [
         {
           "registry": "smithery",
@@ -1043,7 +1043,7 @@
       "timestamp": "2026-02-28T11:28:01.665Z"
     },
     {
-      "package": "@csgaglobal/sports-analytics-ai",
+      "package": "@meok-labs/sports-analytics-ai",
       "results": [
         {
           "registry": "smithery",
@@ -1061,7 +1061,7 @@
       "timestamp": "2026-02-28T11:28:01.674Z"
     },
     {
-      "package": "@csgaglobal/sqlite-db",
+      "package": "@meok-labs/sqlite-db",
       "results": [
         {
           "registry": "smithery",
@@ -1079,7 +1079,7 @@
       "timestamp": "2026-02-28T11:28:01.702Z"
     },
     {
-      "package": "@csgaglobal/supply-chain-ai",
+      "package": "@meok-labs/supply-chain-ai",
       "results": [
         {
           "registry": "smithery",
@@ -1097,7 +1097,7 @@
       "timestamp": "2026-02-28T11:28:01.716Z"
     },
     {
-      "package": "@csgaglobal/telecom-ai",
+      "package": "@meok-labs/telecom-ai",
       "results": [
         {
           "registry": "smithery",
@@ -1115,7 +1115,7 @@
       "timestamp": "2026-02-28T11:28:01.730Z"
     },
     {
-      "package": "@csgaglobal/terranova-defence",
+      "package": "@meok-labs/terranova-defence",
       "results": [
         {
           "registry": "smithery",
@@ -1133,7 +1133,7 @@
       "timestamp": "2026-02-28T11:28:01.751Z"
     },
     {
-      "package": "@csgaglobal/thn-global",
+      "package": "@meok-labs/thn-global",
       "results": [
         {
           "registry": "smithery",
@@ -1151,7 +1151,7 @@
       "timestamp": "2026-02-28T11:28:01.756Z"
     },
     {
-      "package": "@csgaglobal/threat-intelligence",
+      "package": "@meok-labs/threat-intelligence",
       "results": [
         {
           "registry": "smithery",
@@ -1169,7 +1169,7 @@
       "timestamp": "2026-02-28T11:28:01.764Z"
     },
     {
-      "package": "@csgaglobal/time-zones",
+      "package": "@meok-labs/time-zones",
       "results": [
         {
           "registry": "smithery",
@@ -1187,7 +1187,7 @@
       "timestamp": "2026-02-28T11:28:01.777Z"
     },
     {
-      "package": "@csgaglobal/travel-hospitality-ai",
+      "package": "@meok-labs/travel-hospitality-ai",
       "results": [
         {
           "registry": "smithery",
@@ -1205,7 +1205,7 @@
       "timestamp": "2026-02-28T11:28:01.782Z"
     },
     {
-      "package": "@csgaglobal/vercel-deploy",
+      "package": "@meok-labs/vercel-deploy",
       "results": [
         {
           "registry": "smithery",
@@ -1223,7 +1223,7 @@
       "timestamp": "2026-02-28T11:28:01.785Z"
     },
     {
-      "package": "@csgaglobal/vulnerability-scanner",
+      "package": "@meok-labs/vulnerability-scanner",
       "results": [
         {
           "registry": "smithery",

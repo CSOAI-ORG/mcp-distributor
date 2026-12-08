@@ -7,7 +7,7 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/autonomous-vehicles'
+  npx: '@meok-labs/autonomous-vehicles'
 categories:
   - Automotive
   - AI Governance

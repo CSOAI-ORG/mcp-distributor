@@ -7,7 +7,7 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/cobol-bridge'
+  npx: '@meok-labs/cobol-bridge'
 categories:
   - Legacy Systems
   - Infrastructure

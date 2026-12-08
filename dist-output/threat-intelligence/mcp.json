@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/threat-intelligence",
+  "name": "@meok-labs/threat-intelligence",
   "description": "Threat intelligence platform for IOC management, threat feed aggregation, and cyber threat analysis.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/threat-intelligence"
+      "@meok-labs/threat-intelligence"
     ]
   },
   "keywords": [

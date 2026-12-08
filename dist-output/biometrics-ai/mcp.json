@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/biometrics-ai",
+  "name": "@meok-labs/biometrics-ai",
   "description": "AI governance for biometric systems including facial recognition oversight, identity verification compliance, and privacy-preserving biometric AI.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/biometrics-ai"
+      "@meok-labs/biometrics-ai"
     ]
   },
   "keywords": [

@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/financial-ai",
+  "name": "@meok-labs/financial-ai",
   "description": "AI governance for financial services including algorithmic trading oversight, credit scoring fairness, and anti-money laundering AI compliance.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/financial-ai"
+      "@meok-labs/financial-ai"
     ]
   },
   "keywords": [

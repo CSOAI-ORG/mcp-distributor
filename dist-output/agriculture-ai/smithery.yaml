@@ -7,7 +7,7 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/agriculture-ai'
+  npx: '@meok-labs/agriculture-ai'
 categories:
   - Agriculture
   - AI Governance

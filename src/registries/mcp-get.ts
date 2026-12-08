@@ -19,7 +19,7 @@ function buildMcpManifest(meta: McpServerMeta): McpManifest {
     name: meta.name,
     description: meta.description,
     version: meta.version,
-    vendor: typeof meta.raw.author === "string" ? meta.raw.author : "CSGA Global",
+    vendor: typeof meta.raw.author === "string" ? meta.raw.author : "MEOK AI Labs",
     sourceUrl: meta.repoUrl,
     license: meta.license,
     runtime: "node",
