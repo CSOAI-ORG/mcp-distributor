@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/dsrb-defence",
+  "name": "@meok-labs/dsrb-defence",
   "description": "Defence Standards Review Board compliance toolkit for military AI systems with STANAG alignment and NATO interoperability.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/dsrb-defence"
+      "@meok-labs/dsrb-defence"
     ]
   },
   "keywords": [

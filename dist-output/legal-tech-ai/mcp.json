@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/legal-tech-ai",
+  "name": "@meok-labs/legal-tech-ai",
   "description": "AI governance for legal technology including contract analysis AI, case prediction oversight, and legal research AI compliance.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/legal-tech-ai"
+      "@meok-labs/legal-tech-ai"
     ]
   },
   "keywords": [

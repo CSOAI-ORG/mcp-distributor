@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/autonomous-vehicles",
+  "name": "@meok-labs/autonomous-vehicles",
   "description": "AI governance for autonomous vehicle technology including safety validation, sensor fusion oversight, and regulatory compliance for self-driving systems.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/autonomous-vehicles"
+      "@meok-labs/autonomous-vehicles"
     ]
   },
   "keywords": [

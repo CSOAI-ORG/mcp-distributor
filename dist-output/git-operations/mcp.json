@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/git-operations",
+  "name": "@meok-labs/git-operations",
   "description": "Git repository management with branch operations, commit analysis, merge conflict resolution, and workflow automation.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/git-operations"
+      "@meok-labs/git-operations"
     ]
   },
   "keywords": [

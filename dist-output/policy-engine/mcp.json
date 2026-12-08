@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/policy-engine",
+  "name": "@meok-labs/policy-engine",
   "description": "Policy-as-code engine for defining, evaluating, and enforcing organizational policies across AI systems and infrastructure.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/policy-engine"
+      "@meok-labs/policy-engine"
     ]
   },
   "keywords": [

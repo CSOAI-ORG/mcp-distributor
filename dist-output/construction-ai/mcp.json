@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/construction-ai",
+  "name": "@meok-labs/construction-ai",
   "description": "AI governance for construction technology including safety prediction, project estimation oversight, and building code compliance AI.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/construction-ai"
+      "@meok-labs/construction-ai"
     ]
   },
   "keywords": [

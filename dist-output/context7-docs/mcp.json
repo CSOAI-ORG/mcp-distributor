@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/context7-docs",
+  "name": "@meok-labs/context7-docs",
   "description": "Context-aware documentation search and retrieval with semantic understanding and cross-reference capabilities.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/context7-docs"
+      "@meok-labs/context7-docs"
     ]
   },
   "keywords": [

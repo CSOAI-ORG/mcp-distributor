@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/notion-workspace",
+  "name": "@meok-labs/notion-workspace",
   "description": "Notion workspace integration for page management, database operations, and collaborative content workflows.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/notion-workspace"
+      "@meok-labs/notion-workspace"
     ]
   },
   "keywords": [

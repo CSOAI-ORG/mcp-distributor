@@ -20,7 +20,7 @@ function generateSubmissionMarkdown(
   extraNotes: string
 ): string {
   const author =
-    typeof meta.raw.author === "string" ? meta.raw.author : "CSGA Global";
+    typeof meta.raw.author === "string" ? meta.raw.author : "MEOK AI Labs";
 
   return `# ${registryName} Submission — ${meta.name}
 
