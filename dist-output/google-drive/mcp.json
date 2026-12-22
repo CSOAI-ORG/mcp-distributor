@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/google-drive",
+  "name": "@meok-labs/google-drive",
   "description": "Google Drive integration for file management, search, sharing, and collaborative document workflows.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/google-drive"
+      "@meok-labs/google-drive"
     ]
   },
   "keywords": [

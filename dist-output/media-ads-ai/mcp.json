@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/media-ads-ai",
+  "name": "@meok-labs/media-ads-ai",
   "description": "AI governance for media and advertising technology including content recommendation oversight, ad targeting compliance, and misinformation detection.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/media-ads-ai"
+      "@meok-labs/media-ads-ai"
     ]
   },
   "keywords": [

@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/time-zones",
+  "name": "@meok-labs/time-zones",
   "description": "Time zone management with conversion, scheduling across zones, and meeting time optimization.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/time-zones"
+      "@meok-labs/time-zones"
     ]
   },
   "keywords": [

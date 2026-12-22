@@ -72,7 +72,7 @@ export function discoverPackages(baseDir: string): McpServerMeta[] {
     if (!entry.isDirectory()) continue;
     const pkgDir = join(baseDir, entry.name);
     const meta = parsePackageMeta(pkgDir);
-    if (meta && meta.name.startsWith("@csgaglobal/")) {
+    if (meta && meta.name.startsWith("@meok-labs/")) {
       packages.push(meta);
     }
   }

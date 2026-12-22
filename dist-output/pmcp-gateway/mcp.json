@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/pmcp-gateway",
+  "name": "@meok-labs/pmcp-gateway",
   "description": "MCP Protocol Gateway for routing, load balancing, and managing multiple MCP server connections.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/pmcp-gateway"
+      "@meok-labs/pmcp-gateway"
     ]
   },
   "keywords": [

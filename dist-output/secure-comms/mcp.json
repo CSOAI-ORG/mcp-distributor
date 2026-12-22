@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/secure-comms",
+  "name": "@meok-labs/secure-comms",
   "description": "Secure communications toolkit with encrypted messaging, key management, and secure channel establishment.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/secure-comms"
+      "@meok-labs/secure-comms"
     ]
   },
   "keywords": [

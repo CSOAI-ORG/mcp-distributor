@@ -5,6 +5,6 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/slack-messaging'
+  npx: '@meok-labs/slack-messaging'
 categories:
   - Communication

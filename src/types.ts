@@ -27,7 +27,7 @@ export interface McpPackageJson {
 }
 
 export interface McpServerMeta {
-  /** Package name e.g. @csgaglobal/ai-governance */
+  /** Package name e.g. @meok-labs/ai-governance */
   name: string;
   /** Short name without scope e.g. ai-governance */
   shortName: string;

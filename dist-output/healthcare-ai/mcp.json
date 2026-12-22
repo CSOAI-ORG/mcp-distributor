@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/healthcare-ai",
+  "name": "@meok-labs/healthcare-ai",
   "description": "AI governance for healthcare technology including clinical decision support oversight, medical imaging AI validation, and patient data AI compliance.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/healthcare-ai"
+      "@meok-labs/healthcare-ai"
     ]
   },
   "keywords": [

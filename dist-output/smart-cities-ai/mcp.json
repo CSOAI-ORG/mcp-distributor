@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/smart-cities-ai",
+  "name": "@meok-labs/smart-cities-ai",
   "description": "AI governance for smart city infrastructure including traffic management, public safety, and urban planning systems.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/smart-cities-ai"
+      "@meok-labs/smart-cities-ai"
     ]
   },
   "keywords": [

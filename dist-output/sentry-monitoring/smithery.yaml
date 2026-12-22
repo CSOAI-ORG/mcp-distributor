@@ -5,6 +5,6 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/sentry-monitoring'
+  npx: '@meok-labs/sentry-monitoring'
 categories:
   - Tools & Utilities

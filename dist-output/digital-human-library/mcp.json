@@ -1,8 +1,8 @@
 {
-  "name": "@csgaglobal/digital-human-library",
+  "name": "@meok-labs/digital-human-library",
   "description": "Governance framework for digital human and AI avatar technologies including deepfake detection, consent management, and digital identity protection.",
   "version": "1.0.0",
-  "vendor": "CSGA Global",
+  "vendor": "MEOK AI Labs",
   "sourceUrl": "https://github.com/meok-ai/mcp-servers",
   "license": "CC0-1.0",
   "runtime": "node",
@@ -10,7 +10,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "@csgaglobal/digital-human-library"
+      "@meok-labs/digital-human-library"
     ]
   },
   "keywords": [

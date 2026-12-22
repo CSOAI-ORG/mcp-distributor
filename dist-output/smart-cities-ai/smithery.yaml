@@ -5,6 +5,6 @@ repository: https://github.com/meok-ai/mcp-servers
 license: CC0-1.0
 runtime: node
 command:
-  npx: '@csgaglobal/smart-cities-ai'
+  npx: '@meok-labs/smart-cities-ai'
 categories:
   - Smart Cities & IoT
